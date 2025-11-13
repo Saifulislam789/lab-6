@@ -1,9 +1,24 @@
-#include <iostream>
-using namespace std;
+Git is a version control system (VCS) — a tool that helps you track changes in your code and collaborate with others.
 
-int main() 
-{
-    cout << "Saiful Islam" << endl;
-    return 0;
-}
+🔍 Key Features:
 
+Tracks changes: You can see what changed, when, and by whom.
+
+Revert anytime: Go back to an older version if something breaks.
+
+Branching & Merging: Work on different features or experiments separately without affecting the main code.
+
+GitHub is a cloud-based hosting service for Git repositories.
+It allows developers to store, share, and collaborate on projects online.
+
+🌐 Key Features:
+
+Remote repositories (backup your work online)
+
+Collaboration (multiple developers can contribute)
+
+Pull Requests (suggest changes for review)
+
+Issues & Discussions (manage bugs and features)
+
+GitHub Actions (automate tasks like testing or deployment)
