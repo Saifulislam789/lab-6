@@ -1,3 +1,9 @@
-lab 6
-its my practice repositry
-change done
+#include <iostream>
+using namespace std;
+
+int main() 
+{
+    cout << "Saiful Islam" << endl;
+    return 0;
+}
+
